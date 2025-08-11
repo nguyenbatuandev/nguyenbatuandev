@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi, I'm Nguyen Ba Tuan 👋</h1>
 <p align="center">
   Software Engineering Intern (.NET) · Back-end enthusiast · Ho Chi Minh City, Vietnam
@@ -12,39 +11,39 @@
 
 ---
 
-### 👋 Về em
-Em là **Nguyễn Bá Tuân**, thực tập sinh **Back-end (.NET)**, thích xây các hệ thống **ổn định, dễ mở rộng** và viết code **sạch – có kiểm thử**.  
-Mục tiêu gần: trau dồi **ASP.NET Core, Entity Framework**, kỹ năng **thiết kế CSDL** và **DevOps cơ bản** để trở thành **Backend Engineer**.
+### 👋 About me
+I'm **Nguyen Ba Tuan**, a **Back-end (.NET) intern** who enjoys building **stable, scalable** systems and writing **clean, well-tested** code.  
+Near-term goal: deepen **ASP.NET Core** and **Entity Framework**, strengthen **database design** and **basic DevOps** skills to become a **Backend Engineer**.
 
-- **Địa điểm:** Tan Khanh Ward, Ho Chi Minh City  
-- **Học vấn:** Thu Dau Mot University (2021–2026) — GPA **7.4/10**  
-- **Quan tâm:** Clean Architecture, RESTful API, logging/monitoring, authN/authZ
-
----
-
-### 🧰 Kỹ năng chính
-- **Ngôn ngữ & Frameworks:** C#, **ASP.NET Core** (MVC/Web API), Entity Framework / LINQ, WinForms  
-- **Bảo mật & Middleware:** JWT, RBAC, Middleware, Dependency Injection, Validation (FluentValidation)  
-- **Quan trắc & Logging:** Serilog, NLog  
-- **Cơ sở dữ liệu:** SQL Server, MySQL  
-- **Frontend cơ bản:** HTML/CSS, JavaScript/jQuery  
-- **Công cụ:** Visual Studio, Git, Postman, NuGet, Docker
+- **Location:** Tan Khanh Ward, Ho Chi Minh City  
+- **Education:** Thu Dau Mot University (2021–2026) — GPA **7.4/10**  
+- **Interests:** Clean Architecture, RESTful APIs, logging/monitoring, authN/authZ
 
 ---
 
-### 💼 Kinh nghiệm
+### 🧰 Core Skills
+- **Languages & Frameworks:** C#, **ASP.NET Core** (MVC/Web API), Entity Framework / LINQ, WinForms  
+- **Security & Middleware:** JWT, RBAC, middleware, dependency injection, validation (FluentValidation)  
+- **Monitoring & Logging:** Serilog, NLog  
+- **Databases:** SQL Server, MySQL  
+- **Basic Frontend:** HTML/CSS, JavaScript/jQuery  
+- **Tools:** Visual Studio, Git, Postman, NuGet, Docker
+
+---
+
+### 💼 Experience
 **Software Engineering Intern (Back-end) — SENDO Technology JSC**  
 `06/2025 – 08/2025`  
-- Hỗ trợ **sửa lỗi**, phát triển **API** nhỏ và **validate business logic**.  
-- Viết **truy vấn SQL** cơ bản, hỗ trợ vận hành dữ liệu cho module nội bộ.  
-- Tham gia **code review**, làm việc theo **Agile/Scrum**; ghi chép **internal notes** và chia sẻ kiến thức.
+- Supported **bug fixing**, built small **APIs**, and **validated business logic**.  
+- Wrote **basic SQL queries** and supported data operations for internal modules.  
+- Participated in **code reviews**, worked in **Agile/Scrum**, and wrote **internal technical notes** to share knowledge.
 
 ---
 
-### 📚 Hiện đang học
-- **ASP.NET Core sâu hơn** (filters, caching, background tasks)  
+### 📚 Currently Learning
+- **Deeper ASP.NET Core** (filters, caching, background tasks)  
 - **Entity Framework Core** (performance, migrations, transactions)  
-- **Docker & deploy** cơ bản (compose, logging)
+- **Docker & basic deployment** (Compose, logging)
 
 ---
 
@@ -56,7 +55,7 @@ Mục tiêu gần: trau dồi **ASP.NET Core, Entity Framework**, kỹ năng **t
 
 ---
 
-### 📫 Liên hệ
+### 📫 Contact
 - **Email:** nguyenbatuan07122002@gmail.com  
 - **Phone:** 0948461059  
 - **LinkedIn:** https://www.linkedin.com/in/tuannbdev
